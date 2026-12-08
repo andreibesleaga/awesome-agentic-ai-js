@@ -325,6 +325,7 @@ Critical observability, evaluation, and execution tools for production agents.
 *   [**Lakera Guard**](https://www.lakera.ai/lakera-guard) - Runtime API for prompt-injection, jailbreak, PII, and agent tool-call policy enforcement; vendor-neutral REST API with JS/TS clients.
 *   [**NVIDIA NeMo Guardrails**](https://github.com/NVIDIA-NeMo/Guardrails) - Programmable guardrails (Colang DSL); Python runtime, callable from JS/TS apps via API.
 *   [**Microsoft Presidio**](https://microsoft.github.io/presidio/) - PII detection and anonymisation SDK (Python core); commonly used as a redaction step in JS/TS pipelines via API or container.
+*   [**Ironheights**](https://github.com/Frank-Masciopinto/ironheights) - **TypeScript** CLI and MCP server (`npx ironheights scan`, `ironheights mcp`) that statically checks agent skills (`SKILL.md`) and MCP tool manifests before install for hidden instructions, credential reads, remote-exec installers and persistence. Rule-based, pre-1.0, Apache-2.0.
 
 ---
 
