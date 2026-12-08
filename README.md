@@ -175,6 +175,7 @@ If you are coming from Python, here are the best JS/TS equivalents:
 *   [**Simple Agentic System (No Framework / Tutorial)**](https://pguso.medium.com/agentic-ai-in-javascript-no-frameworks-dc9f8fcaecc3)
 
 ### Tier 2: Medium Complexity (Specialized Tools)
+*   [**Soloknuckle**](https://github.com/z99wE/soloknuckle) - Local production-hygiene gate for coding agents: secret scanning, destructive-command firewall and MCP verdicts.
 
 *   [**Social Media Agent**](https://github.com/langchain-ai/social-media-agent)
 *   [**Fully Local PDF Chatbot**](https://github.com/jacoblee93/fully-local-pdf-chatbot)
