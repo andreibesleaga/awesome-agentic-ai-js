@@ -180,6 +180,7 @@ If you are coming from Python, here are the best JS/TS equivalents:
 *   [**Social Media Agent**](https://github.com/langchain-ai/social-media-agent)
 *   [**Fully Local PDF Chatbot**](https://github.com/jacoblee93/fully-local-pdf-chatbot)
 *   [**Claude-Code-Tips (CLI Patterns)**](https://github.com/ykdojo/claude-code-tips)
+*   [**IMBA Wallet Agent MCP**](https://github.com/IMBAwallet/agent-mcp) - TypeScript MIT-licensed hosted MCP servers (keyless docs + Ed25519 prepaid spend with zero crypto-withdrawal endpoints) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards.
 
 ### Tier 3: Complex Projects (Platforms & Orchestration)
 
