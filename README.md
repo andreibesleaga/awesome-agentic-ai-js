@@ -180,6 +180,7 @@ If you are coming from Python, here are the best JS/TS equivalents:
 *   [**Social Media Agent**](https://github.com/langchain-ai/social-media-agent)
 *   [**Fully Local PDF Chatbot**](https://github.com/jacoblee93/fully-local-pdf-chatbot)
 *   [**Claude-Code-Tips (CLI Patterns)**](https://github.com/ykdojo/claude-code-tips)
+*   [**AllRatesToday MCP Server**](https://github.com/AllRates-Today/mcp-server) - TypeScript MCP server that gives agents live, historical and official central bank exchange rates.
 
 ### Tier 3: Complex Projects (Platforms & Orchestration)
 
