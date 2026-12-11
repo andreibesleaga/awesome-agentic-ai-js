@@ -231,6 +231,7 @@ Critical observability, evaluation, and execution tools for production agents.
     *   [**Promptfoo**](https://promptfoo.dev/) - CLI and library for evaluating LLM outputs and red-teaming agents; JS/TS-native.
     *   [**Evalite**](https://github.com/mattpocock/evalite) ⚠️ *(archived)* - Vitest-based TS-native LLM eval runner by Matt Pocock with a local UI and trace capture.
     *   [**Braintrust SDK JS**](https://github.com/braintrustdata/braintrust-sdk-javascript) - Official TS SDK for the Braintrust eval/tracing platform.
+    *   [**Evalkeeper**](https://github.com/seanhudson/evalkeeper) - MIT eval harness inside a TS app: per-feature answer keys a person confirms, compares models on accuracy, speed and cost, weekly drift check (`@crowandraven/evalkeeper`).
     *   [**AutoEvals**](https://github.com/braintrustdata/autoevals) - Standalone scorer library (factuality, safety, LLM-as-judge); pure TS package.
 *   **Observability & Tracing**
     *   [**LangSmith**](https://smith.langchain.com/) - The unified platform for debugging, testing, and monitoring AI (works great with LangChain/LangGraph).
