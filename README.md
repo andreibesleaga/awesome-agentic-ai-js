@@ -183,6 +183,7 @@ If you are coming from Python, here are the best JS/TS equivalents:
 
 ### Tier 3: Complex Projects (Platforms & Orchestration)
 
+*   [**Orkas**](https://github.com/Orkas-AI/Orkas) - Open-source desktop workspace with a TypeScript/Electron client and a Commander agent that coordinates specialist agents around project files.
 *   [**Open Agent Platform (OAP)**](https://github.com/langchain-ai/open-agent-platform) ⚠️ *(archived)*
 *   [**Open Canvas**](https://github.com/langchain-ai/open-canvas) ⚠️ *(archived)*
 *   [**LLManager (Reflection & Approval Workflow)**](https://github.com/langchain-ai/llmanager) ⚠️ *(archived)*
