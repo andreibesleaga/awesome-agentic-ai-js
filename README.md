@@ -76,6 +76,7 @@ A curated list of **Agentic AI** frameworks, libraries, standards, and resources
     *   [AWS SDK for JS v3](https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/client/bedrock-agent/) - Clients for managing and invoking Bedrock Agents (`@aws-sdk/client-bedrock-agent`).
 *   [**Microsoft Semantic Kernel**](https://github.com/microsoft/semantic-kernel) - SDK for integrating LLMs with existing code.
     *   *Status*: Microsoft's official SK does not yet ship a TypeScript build; the community-maintained port [`@semantic-kernel-typescript/core`](https://www.npmjs.com/package/@semantic-kernel-typescript/core) provides a JS/TS implementation of the SK concepts.
+* [**ReMynd**](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ## Multi-Agent Orchestration
 
