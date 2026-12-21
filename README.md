@@ -238,6 +238,7 @@ Critical observability, evaluation, and execution tools for production agents.
     *   [**LangSmith**](https://smith.langchain.com/) - The unified platform for debugging, testing, and monitoring AI (works great with LangChain/LangGraph).
     *   [**Helicone**](https://helicone.ai/) - Open-source LLM observability platform.
     *   [**Langfuse**](https://langfuse.com/) - Open-source LLM engineering platform (traces, evals, prompt management).
+    *   [**Agnost AI**](https://docs.agnost.ai/typescript-conversation) - Hosted evals and monitoring for production agents, with a TS SDK and OpenTelemetry setup guides for the Vercel AI SDK, Mastra and VoltAgent. Judges every conversation against plain-English checks, turns failures into eval datasets and runs evals as a CI check on pull requests.
 
 ## Resources
 
