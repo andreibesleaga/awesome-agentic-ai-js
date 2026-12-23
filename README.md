@@ -67,7 +67,7 @@ A curated list of **Agentic AI** frameworks, libraries, standards, and resources
 *   [**ElizaOS**](https://github.com/elizaOS/eliza) - TypeScript "agentic OS" with a large plugin ecosystem (Discord, Twitter, Solana, EVM).
 *   [**Google ADK for TypeScript**](https://github.com/google/adk-js) - TypeScript port of Google's Agent Development Kit for code-first multi-agent systems.
 *   [**Cognipeer Agent SDK**](https://github.com/Cognipeer/agent-sdk) - Lightweight, message-first TypeScript agent runtime with planning, history summarization, sub-agents, tool approvals, MCP support and OpenTelemetry trace export.
-*   [**Astreus**](https://astreus.org/) - Open-source TypeScript framework for agents with sub-agent delegation, persistent memory, graph workflows and MCP tools, storing state in SQLite or PostgreSQL.
+*   [**Astreus**](https://astreus.pzza.works/) - Open-source TypeScript framework for agents with sub-agent delegation, persistent memory, graph workflows and MCP tools, storing state in SQLite or PostgreSQL.
     *   [GitHub](https://github.com/astreus-ai/astreus)
 
 ## Cloud & Commercial AI Agents
