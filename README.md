@@ -332,7 +332,7 @@ Critical observability, evaluation, and execution tools for production agents.
 *   [**NVIDIA NeMo Guardrails**](https://github.com/NVIDIA-NeMo/Guardrails) - Programmable guardrails (Colang DSL); Python runtime, callable from JS/TS apps via API.
 *   [**Microsoft Presidio**](https://microsoft.github.io/presidio/) - PII detection and anonymisation SDK (Python core); commonly used as a redaction step in JS/TS pipelines via API or container.
 *   [**Ironheights**](https://github.com/Frank-Masciopinto/ironheights) - **TypeScript** CLI and MCP server (`npx ironheights scan`, `ironheights mcp`) that statically checks agent skills (`SKILL.md`) and MCP tool manifests before install for hidden instructions, credential reads, remote-exec installers and persistence. Rule-based, pre-1.0, Apache-2.0.
-*   [**taintwall**](https://github.com/avinashgaurav/taintwall) - **TypeScript** library and MCP proxy (`taintwall` on npm; `npx -y taintwall-mcp -- <server command>`): once an agent has read outside text, tool calls routed through its policy that write or send data wait for a person to approve that exact call. Tool results are redacted (cards, secrets, India IDs) and decisions go to a tamper-evident audit log. Adapters for Vercel AI SDK, LangChain.js, OpenAI Agents SDK and others; runs in your own process. MIT.
+*   [**taintwall**](https://github.com/avinashgaurav/taintwall) - TypeScript library and MCP proxy that holds risky tool calls for human approval once an agent has read outside text.
 
 ---
 
